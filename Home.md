@@ -1,6 +1,6 @@
 # Welcome to the VolvoWrench wiki!
 
-This tool aims to work with every ".dem" and ".sav" version made by valve but portal 2 dem support is not done yet because I can't reach Fatalis 😢 
+This tool works with every ".dem" and ".sav" version made by valve.
 
 ***
 # How to use?
