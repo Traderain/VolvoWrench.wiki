@@ -34,12 +34,12 @@ For old engine you can use this ahk script to make your game borderless:
 WinWait, ahk_class Valve001
 IfWinExist
 {
-WinSet, Style, -0xC00000 ; remove the titlebar and border(s)
-WinMove, , , 0, 0, 1920, 1080 ; move the window to 0,0 and reize it to 1024x900
+    WinSet, Style, -0xC00000 ; remove the titlebar and border(s)
+    WinMove, , , 0, 0, 1920, 1080 ; move the window to 0,0 and reize it to 1024x900
 }
 else
 {
-ExitApp
+    ExitApp
 }
 	
 ```
