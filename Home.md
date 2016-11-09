@@ -24,3 +24,8 @@ This tool works with every ".dem" and ".sav" version made by valve.
 - This repairs broken goldsource engine demos so if you crash mid run this may save your life.
 
 ***
+
+### Overlay
+- Check out its own wiki page here: [[Overlay]].
+
+***
