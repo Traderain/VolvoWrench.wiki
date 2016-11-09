@@ -5,20 +5,22 @@ This is used mainly when you are grinding a semgent for a segmented speedrun.
 ***
 
 ## Usage
-1. Load a demo into VolvoWrench
+ - Load a demo into VolvoWrench
 
 ![](http://i.imgur.com/1DmPfmv.png)
 
-2. Change the hotkey settings/the overlay settings
+ - Change the hotkey settings/the overlay settings
 
 ![](http://i.imgur.com/NAlOPDs.png)
 ![](http://i.imgur.com/P7QCKvZ.png)
 
-3. Launch the overlay
+- Launch the overlay
 
 ![](http://i.imgur.com/TJ1Ws8O.png)
 ***
 
+## After that you should have something like this when you switch to your game:
+![](http://i.imgur.com/XQOB7BW.png)
 ## Common errors
 - If your game is in fullscreen mode the program can't draw the overlay so please switch it to windowed or borderless.
 
