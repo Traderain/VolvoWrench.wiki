@@ -6,9 +6,12 @@ This is used mainly when you are grinding a semgent for a segmented speedrun.
 
 ## Usage
 1. Load a demo into VolvoWrench
+![](http://i.imgur.com/1DmPfmv.png)
 2. Change the hotkey settings/the overlay settings
+![](http://i.imgur.com/NAlOPDs.png)
+![](http://i.imgur.com/P7QCKvZ.png)
 3. Launch the overlay
-
+![](http://i.imgur.com/TJ1Ws8O.png)
 ***
 
 ## Common errors
