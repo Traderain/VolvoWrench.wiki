@@ -5,11 +5,11 @@ This is used mainly when you are grinding a semgent for a segmented speedrun.
 ***
 
 ## Usage
- - Load a demo into VolvoWrench
+ - Load a demo into VolvoWrench (you can also just drag&drop)
 
 ![](http://i.imgur.com/1DmPfmv.png)
 
- - Change the hotkey settings/the overlay settings
+ - Change the hotkey settings/the overlay settings (not necessary but make sure to check the key to close it)
 
 ![](http://i.imgur.com/NAlOPDs.png)
 ![](http://i.imgur.com/P7QCKvZ.png)
