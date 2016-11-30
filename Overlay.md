@@ -1,6 +1,6 @@
 # VolvoWrench overlay
 
-This is used mainly when you are grinding a semgent for a segmented speedrun.
+This is used mainly when you are grinding a segment for a segmented speedrun.
 
 ***
 
