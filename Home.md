@@ -13,8 +13,9 @@ This tool works with every ".dem" and ".sav" version made by valve.
 
 ## Game specific tools
 ### Netdecode/Demo decoder
-- This only works with source engine demos which are not on the current branch.
+- This only works with source engine demos which are not on the L4D2 Branch.
 - It allows you to view "frame" by "frame" what happens in the demo.
+
 ### Statistics
 - This allows you to check how many times a command has been fired in the demos and generate stats from it.
 
